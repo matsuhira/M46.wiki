@@ -1,3 +1,6 @@
+# note
+M46E-FP is also known as SA46T
+
 # spec
 
 # implementation
